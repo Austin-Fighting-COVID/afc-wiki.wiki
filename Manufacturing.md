@@ -1,10 +1,10 @@
-### Members with manufacturing capabilities (tool-wise):
+### Members with manufacturing capabilities:
 
-| Name           |     Printer    |     CNC    |
-| -------------- |:--------------:| ----------:|
-| Grant Marshall |       X        |      X     |
-| Isaac Williams |       X        |            |
-| person         |       ?        |      ?     |
-| person         |       ?        |      ?     |
-| person         |       ?        |      ?     |
-| person         |       ?        |      ?     |
+| Name             |     Printer    |     CNC    | Woodworking | Welding | Milling |
+| ---------------- |:--------------:| ----------:|------------:|---------|---------|
+| Grant Marshall   |       X        |      X     |      X      |    X    |    X    |
+| Isaac Williams   |       X        |            |             |         |
+| Joseph Thebeault |       X        |      ?     |             |         |
+| Sean Brooks      |                |            |      X      |         |
+| Ben Hunsaker     |                |            |      X      |         |
+| person           |       ?        |      ?     |             |         |
