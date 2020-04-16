@@ -3,5 +3,8 @@
 | Name           |     Printer    |     CNC    |
 | -------------- |:--------------:| ----------:|
 | Grant Marshall |       X        |      X     |
-| person2        |       ?        |      ?     |
-| person3        |       ?        |      ?     |
+| Isaac Williams |       X        |            |
+| person         |       ?        |      ?     |
+| person         |       ?        |      ?     |
+| person         |       ?        |      ?     |
+| person         |       ?        |      ?     |
